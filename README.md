@@ -1,6 +1,6 @@
 # README - Lector RFID con MFRC522 y ESP32
 
-Este proyecto permite leer tarjetas o llaveros RFID (13.56 MHz) utilizando el módulo **MFRC522** conectado a una placa Arduino. El código identifica el chip del lector, muestra información de la tarjeta detectada, lee un bloque de memoria específico (bloque 4) e imprime el nombre "Martina Luna" por el puerto serie.
+Este proyecto permite leer tarjetas o llaveros RFID (13.56 MHz) utilizando el módulo **MFRC522** conectado a una placa ESP32. El código identifica el chip del lector, muestra información de la tarjeta detectada, lee un bloque de memoria específico (bloque 4) e imprime el nombre "Martina Luna" por el puerto serie.
 
 ## Contenido
 
@@ -27,9 +27,9 @@ Este proyecto permite leer tarjetas o llaveros RFID (13.56 MHz) utilizando el m�
 
 ## Esquema de conexión
 
-Conecta el módulo RC522 al Arduino de la siguiente manera:
+Conecta el módulo RC522 al ESP32 de la siguiente manera:
 
-| RC522 | Arduino       |
+| RC522 | ESP32         |
 |-------|---------------|
 | SDA   | D5 (SS_PIN)   |
 | SCK   | D13 (SCK)     |

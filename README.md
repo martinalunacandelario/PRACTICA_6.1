@@ -15,6 +15,7 @@ Este proyecto permite leer tarjetas o llaveros RFID (13.56 MHz) utilizando el m√
   - [Loop](#loop)
 - [Salida esperada en el monitor serie](#salida-esperada-en-el-monitor-serie)
 - [Notas importantes](#notas-importantes)
+- [Fotos realizadas del ejercicio](#fotos-realizadas-del-ejercicio)
 
 ## Requisitos
 
